@@ -251,7 +251,7 @@ def render_issuer_section(d: dict) -> str:
 """
 
     # Panel 1: Term structure
-    fig1 = make_subplots(specs=[[{{"secondary_y": True}}]])
+    fig1 = make_subplots(specs=[[{"secondary_y": True}]])
     fig1.add_trace(
         go.Scatter(x=d["tenors"], y=d["latest_cds_bps"], name="CDS Par Spread (bps)",
                    mode="lines+markers", line=dict(color="#3b82f6", width=2)),
